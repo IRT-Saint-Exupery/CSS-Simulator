@@ -325,7 +325,8 @@ int32 CAM_exp(void)
             make_base_disappear = Attack_data.is_Mahssad;
         OS_MutSemGive(Attack_data.data_mutex);*/
 
-        make_base_disappear = ((rand() % 4) == 0);
+        //make_base_disappear = ((rand() % 4) == 0);
+        make_base_disappear = 1;
 
         if (make_base_disappear)
         {
