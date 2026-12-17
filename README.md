@@ -233,7 +233,7 @@ More information can be found in the simulator guide in [*Doc*](/Doc) folder.
 
 * [ESA 3S 2025](https://indico.esa.int/event/571/attachments/7211/13615/A%20Satellite%20Constellation%20Simulator%20for%20Space.pdf): A satellite constellation simulator for space systems cybersecurity research and development. (Introduction)
 * [IAC 2025](https://dl.iafastro.directory/event/IAC-2025/paper/96166/): A novel simulation platform for space systems cybersecurity R&D. (Focused on attacks and mitigations)
-* [EDCC 2026](https://www.cs.kent.ac.uk/EDCC2026/home): Attack Scenarios and Embedded Intrusion Detection for Space Systems.
+* [EDCC 2026](https://ieeexplore.ieee.org/document/11644196/): Attack Scenarios and Embedded Intrusion Detection for Space Systems. (Heuristic and Signature-based embedded IDS)
 
 If you find this work useful, please acknowledge it by citing these papers.
 
